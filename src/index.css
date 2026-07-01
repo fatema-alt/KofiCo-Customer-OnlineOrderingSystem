@@ -1,0 +1,204 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  font-family: "Inter", sans-serif;
+  background: #050302;
+}
+
+.brand-font {
+  font-family: "Cinzel", serif;
+}
+
+.premium-nav-font {
+  font-family: "Cinzel", serif;
+  letter-spacing: 0.08em;
+}
+
+.premium-btn-font {
+  font-family: "Inter", sans-serif;
+  letter-spacing: 0.04em;
+}
+
+.nav-link {
+  position: relative;
+  font-family: "Cinzel", serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #d8c8b8;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #d9a85c;
+  text-shadow: 0 0 18px rgba(217, 168, 92, 0.45);
+}
+
+.nav-link.active {
+  color: #d9a85c;
+}
+
+.nav-link.active::after,
+.nav-link:hover::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -14px;
+  transform: translateX(-50%);
+  width: 38px;
+  height: 2px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, transparent, #d9a85c, transparent);
+  box-shadow: 0 0 18px rgba(217, 168, 92, 0.85);
+}
+
+.gold-btn {
+  background: linear-gradient(135deg, #d9a85c, #f6d083, #b8792d);
+  color: #090604;
+  font-family: "Inter", sans-serif;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  box-shadow: 0 12px 35px rgba(217, 168, 92, 0.28);
+  transition: all 0.3s ease;
+}
+
+.gold-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 45px rgba(217, 168, 92, 0.42);
+}
+
+.gold-btn.small {
+  padding: 12px 24px;
+  border-radius: 999px;
+  font-size: 14px;
+}
+
+.hero-label-font {
+  font-family: "Cinzel", serif;
+}
+
+.hero-heading-font {
+  font-family: "Playfair Display", serif;
+}
+
+.hero-text-font {
+  font-family: "Inter", sans-serif;
+}
+.brand-font {
+  font-family: "Playfair Display", serif;
+}
+
+.heading-font {
+  font-family: "Playfair Display", serif;
+}
+
+.hero-label-font,
+.section-label-font {
+  font-family: "Cinzel", serif;
+}
+
+.hero-heading-font,
+.section-heading-font,
+.card-heading-font {
+  font-family: "Playfair Display", serif;
+}
+
+.body-font,
+.card-text-font,
+.button-font {
+  font-family: "Inter", sans-serif;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+  color: #d9a85c;
+}
+
+/* Swiper pagination dots adjust */
+.swiper-pagination {
+  bottom: 2px !important; /* adjust this value as needed */
+}
+
+.swiper-pagination-bullet {
+  width: 7px;
+  height: 7px;
+  background: #d9a85c;
+  opacity: 0.7;
+}
+
+.swiper-pagination-bullet-active {
+  opacity: 1;
+}
+/*============  Animation =============*/
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.7s ease both;
+}
+
+.animation-delay-100 {
+  animation-delay: 0.1s;
+}
+
+.animation-delay-200 {
+  animation-delay: 0.2s;
+}
+
+.animation-delay-300 {
+  animation-delay: 0.3s;
+}
+
+.animation-delay-400 {
+  animation-delay: 0.4s;
+}
+.modern-type-letter {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(14px);
+  filter: blur(8px);
+  transition:
+    opacity 0.50s ease,
+    transform 0.50s ease,
+    filter 0.50s ease;
+}
+
+.modern-type-letter-show {
+  opacity: 1;
+  transform: translateY(0);
+  filter: blur(0);
+}
+
+
+
+@keyframes modernCursorBlink {
+  0%,
+  45% {
+    opacity: 1;
+  }
+
+  46%,
+  100% {
+    opacity: 0.15;
+  }
+}
